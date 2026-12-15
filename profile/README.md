@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="../oncex-logo1.png" width="175" alt="openmodels.engineering logo">
+  <img src="../oncex-logo1.png" width="150" alt="openmodels.engineering logo">
 </p>
 
 
