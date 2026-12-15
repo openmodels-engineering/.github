@@ -10,8 +10,8 @@
 
 ## 1. Searchable databases
 
-  1. Searchable database at https://openmodels.engineering
-  2. Searchable GitHub reports at [rivt.info - collaboration](https://rivt.info/rvD04-collab.html#d-4-5-github-search)
+  1. Filter driven database at https://openmodels.engineering
+  2. Full text search of rivt reports on GitHub at [rivt.info - collaboration](https://rivt.info/rvD04-collab.html#d-4-5-github-search)
 
 
 <p align="center">
