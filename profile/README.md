@@ -1,16 +1,21 @@
 
+<p align="center">
+  <img src="./logo1.png" width="175" alt="rivt logo">
+</p>
+
+
 # openModels.engineering
 
-is an open-source project for writing and sharing fundamental engineering models and documents.  It consists of two components.
+is an open-source project for writing and sharing fundamental engineering models and documents.  It consists of two components:
 
-## Searchable databases
+### Searchable databases
 
   1. openModels.engineering database at https://openmodels.engineering
-  2. searchable GitHub reports at [rivt.info](https://rivt.info/rvD04-collab.html#d-4-5-github-search)
+  2. searchable GitHub reports at [rivt.info - collaboration](https://rivt.info/rvD04-collab.html#d-4-5-github-search)
      
-## The rivt desktop program at https://rivt.info
+### The rivt desktop program 
 
-  1. projects
+  1. user manual at https://rivt.info
   2. reports
   3. handbooks 
   4. tools
