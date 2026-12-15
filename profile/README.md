@@ -26,4 +26,4 @@
   3. Reports
   4. Handbooks 
   5. Tools at https://rivt.tools
-  6. Runtime source code at https://rivtlib.dev
+  6. Runtime Python package and source code at https://rivtlib.dev
