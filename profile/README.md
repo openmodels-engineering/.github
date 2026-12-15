@@ -25,5 +25,5 @@
   2. Downloads at https://rivt.download
   3. Reports
   4. Handbooks 
-  5. ools at https://rivt.tools
+  5. Tools at https://rivt.tools
   6. Runtime source code at https://rivtlib.dev
