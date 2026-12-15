@@ -7,6 +7,10 @@
 <h2 align="center">openModels.engineering</h2>
 <h3 align="center">An open-source project for writing and sharing basic engineering models and documents</h3>
 
+<p align="center">
+  <img src="../rivt-finalx.png" width="150" alt="rivt logo">
+</p>
+
 ## Searchable databases
 
 - Filter driven database linked to cloud sources at https://openmodels.engineering
