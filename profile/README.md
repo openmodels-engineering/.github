@@ -1,13 +1,12 @@
 
-<p align="center">
-  <img src="../oncex-logo1.png" width="150" alt="openmodels.engineering logo">
-</p>
+
+<img src="../oncex-logo1.png" width="150" alt="openmodels.engineering logo">
 
 
-<h2 align="center">openModels.engineering</h2>
-<h3 align="center">An open-source project for writing and sharing basic engineering models and documents</h3>
+# openModels.engineering
+### An open-source project for writing and sharing basic engineering models and documents
 
-
+<br>
 
 ## Searchable databases
 
