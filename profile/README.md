@@ -6,7 +6,7 @@
 
 # openModels.engineering
 
-is an open-source project for writing and sharing fundamental engineering models and documents.  It consists of two components:
+is an open-source project for writing and sharing basic engineering models and documents.  It consists of two components:
 
 ### Searchable databases
 
