@@ -8,7 +8,6 @@
 <hr>
 
 ## Searchable databases
-<hr>
 
 <img src="./opendb1.png" width="150" alt="rivt database logo">
 
@@ -19,7 +18,6 @@
 <hr>
 
 ## **rivt** - A portable desktop program built with Python
-<hr>
 
 <img src="../rivt-finalx.png" width="150" alt="rivt logo">
 
