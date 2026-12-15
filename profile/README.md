@@ -4,9 +4,8 @@
 </p>
 
 
-```                openModels.engineering            ```
-
-### An open-source project for writing and sharing basic engineering models and documents.
+<h1 align="center">openModels.engineering</h1>
+<h2 align="center">An open-source project for writing and sharing basic engineering models and documents</h2>
 
 ## Searchable databases
 
