@@ -8,7 +8,7 @@
 <h3 align="center">An open-source project for writing and sharing basic engineering models and documents</h3>
 
 <p align="center">
-  <img src="../rivt-finalx.png" width="150" alt="rivt logo">
+  <img src="./opendb1.png" width="150" alt="rivt logo">
 </p>
 
 ## Searchable databases
