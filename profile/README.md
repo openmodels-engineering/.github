@@ -16,7 +16,8 @@ is an open-source project for writing and sharing basic engineering models and d
 ### 2. The portable rivt desktop program 
 
   1. user manual at https://rivt.info
-  2. reports
-  3. handbooks 
-  4. tools
-  5. source code at https://rivtlib.dev
+  2. downloads at https://rivt.downloads
+  3. reports
+  4. handbooks 
+  5. tools at https://rivt.tools
+  6. source code at https://rivtlib.dev
