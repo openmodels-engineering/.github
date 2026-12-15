@@ -8,12 +8,12 @@
 
 is an open-source project for writing and sharing basic engineering models and documents.  It consists of two components:
 
-### Searchable databases
+### 1. Searchable databases
 
   1. openModels.engineering database at https://openmodels.engineering
   2. searchable GitHub reports at [rivt.info - collaboration](https://rivt.info/rvD04-collab.html#d-4-5-github-search)
      
-### The rivt desktop program 
+### 2. The portable rivt desktop program 
 
   1. user manual at https://rivt.info
   2. reports
