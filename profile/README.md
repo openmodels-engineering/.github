@@ -8,7 +8,7 @@
 <hr>
 
 ## Searchable databases
-
+<hr>
 
 <img src="./opendb1.png" width="150" alt="rivt database logo">
 
