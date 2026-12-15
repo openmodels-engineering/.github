@@ -12,6 +12,11 @@ is an open-source project for writing and sharing basic engineering models and d
 
   1. openModels.engineering database at https://openmodels.engineering
   2. searchable GitHub reports at [rivt.info - collaboration](https://rivt.info/rvD04-collab.html#d-4-5-github-search)
+
+
+<p align="center">
+  <img src="../rivt-finalx.png" width="125" alt="rivt logo">
+</p>
      
 ### 2. The portable rivt desktop program at https://rivt.info
 
