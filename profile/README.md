@@ -4,8 +4,8 @@
 </p>
 
 
-<h1 align="center">openModels.engineering</h1>
-<h2 align="center">An open-source project for writing and sharing basic engineering models and documents</h2>
+<h2 align="center">openModels.engineering</h2>
+<h3 align="center">An open-source project for writing and sharing basic engineering models and documents</h3>
 
 ## Searchable databases
 
