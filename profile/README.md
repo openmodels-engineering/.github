@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./logo1.png" width="175" alt="rivt logo">
+  <img src="./openmod.png" width="175" alt="rivt logo">
 </p>
 
 
