@@ -51,9 +51,11 @@ An open-source project for writing and sharing basic engineering models and docu
 
 <https://rivt.info> - rivt user manual
 
+<https://rivtinfo.dev> - rivt user manual source code 
+
 <https://rivt.download> - rivt downloads 
 
-<https://rivtinfo.dev> - rivt user manual source code 
+<https://rivt-download.org> - rivt downloads source code
 
 <https://rivtlib.dev> - rivtlib source code 
 
