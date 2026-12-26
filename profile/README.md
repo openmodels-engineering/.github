@@ -39,8 +39,6 @@ An open-source project for writing and sharing basic engineering models and docu
 
 <https://openmodels.engineering> - Filter driven document and model database linked to cloud sources
 
-<https://openmodels-engineering.org> - openmodels-engineering repos (this repo)
-
 <https://rivtinfo.dev> - rivt user manual source code 
 
 <https://rivtlib.dev> - rivtlib source code 
