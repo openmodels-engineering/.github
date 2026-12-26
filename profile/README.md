@@ -2,7 +2,7 @@
 <div align="center">
 <a href="https://openmodels-engineering.org">
 <figure></figure>
-<img src="../oncex-logo1.png" width="150" alt="openmodels.engineering logo">
+<img src="./oncex-logo1.png" width="150" alt="openmodels.engineering logo">
 <br>
 <figcaption>openModels-engineering.org (this page)</figcaption>
 </figure>
@@ -20,7 +20,7 @@ An open-source project for writing and sharing basic engineering models and docu
 
 <a href="https://rivt.info">
 <figure>
-<img src="../rivt-finalx.png" width="150" alt="rivt logo">
+<img src="./rivt-finalx.png" width="150" alt="rivt logo">
 <br>  
 <figcaption>rivt Documents</figcaption>
 </figure>
