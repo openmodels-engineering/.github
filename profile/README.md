@@ -37,8 +37,6 @@ An open-source project for writing and sharing basic engineering models and docu
 
 <https://rivt.tools> - rivt-tool repos
 
-<https://openmodels.engineering> - Filter driven document and model database linked to cloud sources
-
 <https://rivtinfo.dev> - rivt user manual source code 
 
 <https://rivtlib.dev> - rivtlib source code 
