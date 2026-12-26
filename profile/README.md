@@ -24,16 +24,15 @@ openModels.engineering
 <figcaption>Searchable Databases</figcaption>
 </figure>
 
-<hr>
-
 - Filter driven database linked to cloud sources at https://openmodels.engineering
 - Full text search of rivt reports on GitHub at [rivt.info - collaboration](https://rivt.info/rvD04-collab.html#d-4-5-github-search)
 
 <hr>
 
-## **rivt** - A portable desktop program built with Python
-
+<figure>
 <img src="../rivt-finalx.png" width="150" alt="rivt logo">
+<figcaption>Searchable Databases</figcaption>
+</figure>
 
 - User manual at https://rivt.info
 - Downloads at https://rivt.download
