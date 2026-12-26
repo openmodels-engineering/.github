@@ -2,10 +2,12 @@
 <img src="../oncex-logo1.png" width="150" alt="openmodels.engineering logo">
 
 
-openModels.engineering <https://openmodels.engineering>
+<https://openmodels.engineering>
 -----------------------------------------
 
 **An open-source project for writing and sharing basic engineering models and documents**
+
+<br>
 
 <figure>
 <img src="./opendb1.png" width="150" alt="rivt database logo">
