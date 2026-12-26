@@ -1,10 +1,10 @@
 
 <div align="center">
-<a href="https://openmodels.engineering">
+<a href="https://openmodels-engineering.org">
 <figure></figure>
 <img src="../oncex-logo1.png" width="150" alt="openmodels.engineering logo">
 <br>
-<figcaption>openModels.engineering</figcaption>
+<figcaption>openModels-engineering.org (this page)</figcaption>
 </figure>
 </a>
 <https://openmodels.engineering>
