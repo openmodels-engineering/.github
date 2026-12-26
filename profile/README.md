@@ -3,6 +3,7 @@
 <a href="https://openmodels.engineering">
 <figure></figure>
 <img src="../oncex-logo1.png" width="150" alt="openmodels.engineering logo">
+<br>
 <figcaption>openModels.engineering</figcaption>
 </figure>
 </a>
