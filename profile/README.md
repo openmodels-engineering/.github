@@ -58,7 +58,7 @@ An open-source project for writing and sharing basic engineering models and docu
 <br>
 </div>
 
-<https://openmodels.engineering> - Filter driven database linked to cloud sources
+<https://openmodels.engineering> - Filter driven document and model database linked to cloud sources
 
 [rivt.info - collaboration](https://rivt.info/rvD04-collab.html#d-4-5-github-search) - Full text search of **rivt reports** on GitHub
 
