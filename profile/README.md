@@ -50,7 +50,7 @@ An open-source project for writing and sharing basic engineering models and docu
 
 <a href="https://openmodels.engineering">
 <figure>
-<img src="./opendb1.png" width="150" alt="rivt database logo">
+<img src="./opendb3.png" width="150" alt="rivt database logo">
 <br>  
 <figcaption>Searchable Databases</figcaption>
 </figure>
