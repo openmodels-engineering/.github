@@ -16,6 +16,33 @@ An open-source project for writing and sharing basic engineering models and docu
 </div>
 
 
+<div align="center">
+
+<a href="https://rivt.info">
+<figure>
+<img src="../rivt-finalx.png" width="150" alt="rivt logo">
+<br>  
+<figcaption>rivt Documents</figcaption>
+</figure>
+</a>
+</div>
+
+<br>
+
+</div>
+
+<https://rivt.info> - rivt user manual
+
+<https://rivtinfo.dev> - rivt user manual source code 
+
+<https://rivtlib.dev> - rivtlib source code 
+
+<https://rivt.download> - rivt downloads 
+
+<https://rivt-download.org> - rivt downloads source code
+
+
+
 <br>
 
 <div align="center">
@@ -36,29 +63,5 @@ An open-source project for writing and sharing basic engineering models and docu
 [rivt.info - collaboration](https://rivt.info/rvD04-collab.html#d-4-5-github-search) - Full text search of **rivt reports** on GitHub
 
 
-<div align="center">
-
-<a href="https://rivt.info">
-<figure>
-<img src="../rivt-finalx.png" width="150" alt="rivt logo">
-<br>  
-<figcaption>rivt Documents</figcaption>
-</figure>
-</a>
-</div>
-
-<br>
-
-<https://rivt.info> - rivt user manual
-
-<https://rivtinfo.dev> - rivt user manual source code 
-
-<https://rivtlib.dev> - rivtlib source code 
-
-<https://rivt.download> - rivt downloads 
-
-<https://rivt-download.org> - rivt downloads source code
 
 
-
-</div>
