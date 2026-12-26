@@ -19,7 +19,6 @@ openModels.engineering
 
 **An open-source project for writing and sharing basic engineering models and documents**
 
-<hr>
 
 ## Searchable databases
 
