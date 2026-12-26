@@ -4,7 +4,7 @@
 <figure></figure>
 <img src="./oncex-logo1.png" width="150" alt="openmodels.engineering logo">
 <br>
-<figcaption>openModels-engineering.org (this page)</figcaption>
+<figcaption>OpenModels-engineering.org (this page)</figcaption>
 </figure>
 </a>
 <https://openmodels.engineering>
