@@ -1,7 +1,8 @@
 
 <div align="center">
+<a href="https://openmodels.engineering">
 <img src="../oncex-logo1.png" width="150" alt="openmodels.engineering logo">
-
+</a>
 <https://openmodels.engineering>
 <br>
 <br>
@@ -15,11 +16,13 @@ An open-source project for writing and sharing basic engineering models and docu
 
 <div align="center">
 
+<a href="https://openmodels.engineerin">
 <figure>
 <img src="./opendb1.png" width="150" alt="rivt database logo">
 <br>  
 <figcaption>Searchable Databases</figcaption>
 </figure>
+</a>  
 <br>
 <br>
 </div>
@@ -32,11 +35,13 @@ Full text search of **rivt reports** on GitHub at [rivt.info - collaboration](ht
 
 <div align="center">
 
+<a href="https://rivt.info">
 <figure>
 <img src="../rivt-finalx.png" width="150" alt="rivt logo">
 <br>  
 <figcaption>rivt Documents</figcaption>
 </figure>
+</a>
 </div>
 
 <br>
