@@ -39,9 +39,11 @@ An open-source project for writing and sharing basic engineering models and docu
 
 <https://rivtinfo.dev> - rivt user manual source code 
 
+<https://pypi.org/project/rivtlib> - rivtlib on PyPI
+
 <https://rivtlib.dev> - rivtlib source code 
 
-<https://pypi.org/project/rivtlib> - rivtlib on PyPI
+
 
 
 <br>
