@@ -14,6 +14,7 @@
 
 <figure>
 <img src="./opendb1.png" width="150" alt="rivt database logo">
+<br>  
 <figcaption>Searchable Databases</figcaption>
 </figure>
 
@@ -25,6 +26,7 @@
   
 <figure>
 <img src="../rivt-finalx.png" width="150" alt="rivt logo">
+<br>  
 <figcaption>rivt Documents</figcaption>
 </figure>
 
