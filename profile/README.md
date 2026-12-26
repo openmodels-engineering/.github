@@ -1,15 +1,3 @@
-Links
-------------------------------------
-
-<https://rivt.info> - rivt user manual
-
-<https://rivt.download> - rivt downloads 
-
-<https://openmodels.engineering> - rivt and other engineering models and documents
-
-<https://rivtinfo.dev> - rivt user manual source code 
-
-<https://rivtlib.dev> - rivtlib source code (this repo)
 
 <img src="../oncex-logo1.png" width="150" alt="openmodels.engineering logo">
 
@@ -18,6 +6,8 @@ openModels.engineering
 -----------------------------------------
 
 **An open-source project for writing and sharing basic engineering models and documents**
+
+<https://openmodels.engineering> - rivt and other engineering models and documents
 
 <figure>
 <img src="./opendb1.png" width="150" alt="rivt database logo">
@@ -34,9 +24,12 @@ openModels.engineering
 <figcaption>Searchable Databases</figcaption>
 </figure>
 
-- User manual at https://rivt.info
-- Downloads at https://rivt.download
-- Reports
-- Handbooks 
-- Tools at https://rivt.tools
-- Runtime Python package and source code at https://rivtlib.dev
+
+<https://rivt.info> - rivt user manual
+
+<https://rivt.download> - rivt downloads 
+
+<https://rivtinfo.dev> - rivt user manual source code 
+
+<https://rivtlib.dev> - rivtlib source code (this repo)
+
