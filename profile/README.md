@@ -1,7 +1,10 @@
 
 <div align="center">
 <a href="https://openmodels.engineering">
+<figure></figure>
 <img src="../oncex-logo1.png" width="150" alt="openmodels.engineering logo">
+<figcaption>openModels.engineering</figcaption>
+</figure>
 </a>
 <https://openmodels.engineering>
 <br>
@@ -16,7 +19,7 @@ An open-source project for writing and sharing basic engineering models and docu
 
 <div align="center">
 
-<a href="https://openmodels.engineerin">
+<a href="https://openmodels.engineering">
 <figure>
 <img src="./opendb1.png" width="150" alt="rivt database logo">
 <br>  
