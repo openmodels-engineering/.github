@@ -9,6 +9,9 @@
 
 <br>
 
+
+<div align="center">
+
 <figure>
 <img src="./opendb1.png" width="150" alt="rivt database logo">
 <figcaption>Searchable Databases</figcaption>
@@ -19,9 +22,10 @@
 
 <hr>
 
+  
 <figure>
 <img src="../rivt-finalx.png" width="150" alt="rivt logo">
-<figcaption>Searchable Databases</figcaption>
+<figcaption>rivt Documents</figcaption>
 </figure>
 
 
@@ -33,3 +37,4 @@
 
 <https://rivtlib.dev> - rivtlib source code (this repo)
 
+</div>
