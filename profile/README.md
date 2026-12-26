@@ -1,6 +1,7 @@
 
+<div align="center">
 <img src="../oncex-logo1.png" width="150" alt="openmodels.engineering logo">
-
+</div>
 
 <https://openmodels.engineering>
 -----------------------------------------
@@ -8,7 +9,6 @@
 **An open-source project for writing and sharing basic engineering models and documents**
 
 <br>
-
 
 <div align="center">
 
