@@ -17,19 +17,24 @@
 <br>  
 <figcaption>Searchable Databases</figcaption>
 </figure>
+</div>
 
-- Filter driven database linked to cloud sources at https://openmodels.engineering
-- Full text search of rivt reports on GitHub at [rivt.info - collaboration](https://rivt.info/rvD04-collab.html#d-4-5-github-search)
+<br>
+Filter driven database linked to cloud sources at https://openmodels.engineering
+Full text search of rivt reports on GitHub at [rivt.info - collaboration](https://rivt.info/rvD04-collab.html#d-4-5-github-search)
 
 <hr>
 
-  
+<div align="center">
+
 <figure>
 <img src="../rivt-finalx.png" width="150" alt="rivt logo">
 <br>  
 <figcaption>rivt Documents</figcaption>
 </figure>
+</div>
 
+<br>
 
 <https://rivt.info> - rivt user manual
 
