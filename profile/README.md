@@ -31,7 +31,6 @@ An open-source project for writing and sharing basic engineering models and docu
 
 [rivt.info - collaboration](https://rivt.info/rvD04-collab.html#d-4-5-github-search) - Full text search of **rivt reports** on GitHub
 
-<hr>
 
 <div align="center">
 
