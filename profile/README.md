@@ -96,8 +96,14 @@ OpenModels.engineering is an online, filter-driven database of links to basic do
   </tr>
 </table>
 
-[rivt.info - collaboration](https://rivt.info/rvD04-collab.html#d-4-5-github-search) - Full text search of **rivt reports** on GitHub
-
+[rivt.info - collaboration](https://rivt.info/rvD04-collab.html#d-4-5-github-search) 
+<table>
+  <tr>
+    <td width="900">
+Links to page from rivt.info that provides full text search of rivt reports on GitHub
+    </td>
+  </tr>
+</table>
 
 
 
