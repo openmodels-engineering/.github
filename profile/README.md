@@ -66,7 +66,7 @@ rivt-tools is a flexible set of independent calculation tools and launcher that 
 <table>
   <tr>
     <td width="900">
-rivtlib is the runtime Python package for rivt, a portable desktop program for writing and sharing engineering documents and their sources.
+rivtlib is the runtime Python package for rivt.
     </td>
   </tr>
 </table>
