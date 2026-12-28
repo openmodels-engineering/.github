@@ -4,13 +4,13 @@
 <figure></figure>
 <img src="./oncex-logo1.png" width="150" alt="openmodels.engineering logo">
 <br>
-<figcaption>openmodels-engineering.org (this page)</figcaption>
+<figcaption>OpenModels-engineering.org</figcaption>
 </figure>
 </a>
 <https://openmodels.engineering>
 <br>
 <br>
-An open-source project for writing and sharing basic engineering models and documents
+A project for writing and sharing basic engineering models and documents
 <hr>
 </div>
 <br>
