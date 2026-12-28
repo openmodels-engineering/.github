@@ -13,7 +13,6 @@
 An open-source project for writing and sharing basic engineering models and documents
 <hr>
 </div>
-
 <br>
 
 <div align="center">
@@ -25,7 +24,6 @@ An open-source project for writing and sharing basic engineering models and docu
 </figure>
 </a>
 </div>
-
 <br>
 
 
@@ -42,7 +40,6 @@ rivt is a portable desktop distribution for writing and sharing engineering docu
     </td>
   </tr>
 </table>
-
 <br>
 
 <https://rivt.tools> - rivt-tool repos
