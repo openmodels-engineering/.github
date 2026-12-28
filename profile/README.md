@@ -12,9 +12,9 @@
 <br>
 An open-source project for writing and sharing basic engineering models and documents
 <hr>
-
 </div>
 
+<br>
 
 <div align="center">
 
@@ -86,8 +86,9 @@ rivtlib is the runtime Python package for rivt.
 <br>
 </div>
 
-<https://openmodels.engineering> 
+<br>
 
+<https://openmodels.engineering> 
 <table>
   <tr>
     <td width="900">
