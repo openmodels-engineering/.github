@@ -35,6 +35,8 @@ An open-source project for writing and sharing basic engineering models and docu
 
 <https://rivt.download> - rivt download repos 
 
+<https://rivtinfo.dev> - rivt user manual source code 
+
 <table>
   <tr>
     <td width="800">
@@ -55,7 +57,7 @@ rivt-tools is a flexible set of independent calculation tools and launcher, orga
   </tr>
 </table>
 
-<https://rivtinfo.dev> - rivt user manual source code 
+<br>
 
 <https://pypi.org/project/rivtlib> - rivtlib on PyPI
 
