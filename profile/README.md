@@ -39,7 +39,7 @@ An open-source project for writing and sharing basic engineering models and docu
 
 <table>
   <tr>
-    <td width="800">
+    <td width="900">
 rivt is a portable desktop distribution for writing and sharing engineering documents and their sources.
     </td>
   </tr>
@@ -51,7 +51,7 @@ rivt is a portable desktop distribution for writing and sharing engineering docu
 
 <table>
   <tr>
-    <td width="800">
+    <td width="900">
 rivt-tools is a flexible set of independent calculation tools and launcher, organized into categories based on folder names.
     </td>
   </tr>
@@ -65,7 +65,7 @@ rivt-tools is a flexible set of independent calculation tools and launcher, orga
 
 <table>
   <tr>
-    <td width="800">
+    <td width="900">
 rivtlib is the runtime Python package for rivt, a portable desktop program for writing and sharing engineering documents and their sources.
     </td>
   </tr>
