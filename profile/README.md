@@ -47,6 +47,14 @@ rivt is a portable desktop distribution for writing and sharing engineering docu
 
 <https://rivt.tools> - rivt-tool repos
 
+<table>
+  <tr>
+    <td width="800">
+rivt-tools is a flexible set of independent calculation tools and launcher, organized into categories based on folder names.
+    </td>
+  </tr>
+</table>
+
 <https://rivtinfo.dev> - rivt user manual source code 
 
 <https://pypi.org/project/rivtlib> - rivtlib on PyPI
