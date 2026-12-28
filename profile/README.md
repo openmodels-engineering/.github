@@ -86,7 +86,15 @@ rivtlib is the runtime Python package for rivt.
 <br>
 </div>
 
-<https://openmodels.engineering> - Filter driven document and model database linked to cloud sources
+<https://openmodels.engineering> 
+
+<table>
+  <tr>
+    <td width="900">
+OpenModels.engineering is an online, filter-driven database of links to basic documents and models.
+    </td>
+  </tr>
+</table>
 
 [rivt.info - collaboration](https://rivt.info/rvD04-collab.html#d-4-5-github-search) - Full text search of **rivt reports** on GitHub
 
