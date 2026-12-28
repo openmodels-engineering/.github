@@ -35,6 +35,16 @@ An open-source project for writing and sharing basic engineering models and docu
 
 <https://rivt.download> - rivt download repos 
 
+<table>
+  <tr>
+    <td width="800">
+rivt is a portable desktop distribution for writing and sharing engineering documents and their sources.
+    </td>
+  </tr>
+</table>
+
+<br>
+
 <https://rivt.tools> - rivt-tool repos
 
 <https://rivtinfo.dev> - rivt user manual source code 
