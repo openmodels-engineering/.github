@@ -17,7 +17,6 @@ An open-source project for writing and sharing basic engineering models and docu
 <br>
 
 <div align="center">
-
 <a href="https://rivt.info">
 <figure>
 <img src="./rivt-final.png" width="150" alt="rivt logo">
