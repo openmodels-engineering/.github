@@ -52,7 +52,7 @@ rivt is a portable desktop distribution for writing and sharing engineering docu
 <table>
   <tr>
     <td width="900">
-rivt-tools is a flexible set of independent calculation tools and launcher, organized into categories based on folder names.
+rivt-tools is a flexible set of independent calculation tools and launcher that integrates with rivt. 
     </td>
   </tr>
 </table>
