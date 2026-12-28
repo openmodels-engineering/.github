@@ -46,9 +46,7 @@ An open-source project for writing and sharing basic engineering models and docu
 <table>
   <tr>
     <td width="800">
-      <code>
 rivtlib is the runtime Python package for rivt, a portable desktop program for writing and sharing engineering documents and their sources.
-      </code>
     </td>
   </tr>
 </table>
