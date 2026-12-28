@@ -28,7 +28,6 @@ An open-source project for writing and sharing basic engineering models and docu
 
 <br>
 
-</div>
 
 <https://rivt.info> - rivt user manual
 
