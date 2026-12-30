@@ -100,11 +100,11 @@ rivt generates a markdown README version of a rivt report that is available thro
 <tr>
 <!-- column 1 - row 6 -->
 <td valign="middle">
-rivt-tools is a flexible set of independent calculation tools with launcher that integrates with rivt.
+rivt-tools is a flexible set of independent calculation tools with a launcher that integrates with rivt.
 </td>  
 <!-- column 2 - row 6 -->
 <td valign="middle">
-Inspired by the Library of Alexandria, openAlex indexes half a billion scholarly works and makes them easy to search, analyze, and reuse.
+Inspired by the Library of Alexandria, OpenAlex indexes half a billion scholarly works and makes them easy to search, analyze, and reuse.
 </td>
 </tr>
 <!-- ========== row 7 ========== -->
@@ -112,12 +112,12 @@ Inspired by the Library of Alexandria, openAlex indexes half a billion scholarly
 <!-- column 1 - row 7 -->
 <td valign="middle">
  
-<https://rivt.tools> - rivt-tool repos
+<https://rivt.tools> - rivt-tools repos
 </td>
 <!-- column 2 - row 7 -->
 <td valign="middle">
  
-<https://openalex.org> - full text search of rivt reports on GitHub
+<https://openalex.org> - open index of scholarly works
 </td>
 </tr>
 </table>
