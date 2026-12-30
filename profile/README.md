@@ -14,7 +14,9 @@ EDITING NOTES
 
 **OpenModels.engineering**
 
-<https://openmodels.engineering> is an open source project for writing and sharing basic engineering models and documents
+An open source project for writing and sharing basic engineering models and documents
+
+<https://openmodels.engineering> 
 
 </div>
 
