@@ -61,7 +61,7 @@ EDITING NOTES
 
 <https://rivt.download> - rivt download repos
 
-<https://rivtinfo.dev> - rivt user manual source code
+<https://rivtinfo.dev> - source code for rivt user manual
 </td>
 <!-- column 2 - row 3 -->
 <td valign="middle">
@@ -88,7 +88,7 @@ Links to page from rivt.info that provides full text search of rivt reports on G
  
 <https://pypi.org/project/rivtlib> - rivtlib on PyPI
 
-<https://rivtlib.dev> - rivtlib source code on GitHub
+<https://rivtlib.dev> - source code for rivtlib on GitHub
 </td>
 <!-- column 2 - row 5 -->
 <td valign="middle">
