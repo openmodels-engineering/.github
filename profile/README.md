@@ -104,7 +104,7 @@ rivt-tools is a flexible set of independent calculation tools with launcher that
 </td>  
 <!-- column 2 - row 6 -->
 <td valign="middle">
-Inspired by the Library of Alexandria, it indexes half a billion scholarly works and makes them easy to search, analyze, and reuse.
+Inspired by the Library of Alexandria, openAlex indexes half a billion scholarly works and makes them easy to search, analyze, and reuse.
 </td>
 </tr>
 <!-- ========== row 7 ========== -->
