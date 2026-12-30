@@ -14,7 +14,7 @@ EDITING NOTES
 
 **OpenModels.engineering**
 
-<https://openmodels.engineering> is a project for writing and sharing basic engineering models and documents
+<https://openmodels.engineering> is an open source project for writing and sharing basic engineering models and documents
 
 </div>
 
@@ -29,12 +29,14 @@ EDITING NOTES
 <!-- column 1 - row 1 -->
 <td width="50%" align="center" valign="middle">
 <a href="https://rivt.info"><img src="./rivt-final.png" width="140" alt="rivt logo"></a>
+ 
 **rivt Documents** <br><br>
 </td>
 <!-- column 2 - row 1 -->
 <td width="50%" align="center" valign="middle">
 <a href="https://openmodels.info"><img src="./opendb3.png" width="145" alt="rivt database logo"></a>
-  **Searchable Databases**<br><br>
+
+ **Searchable Databases**<br><br>
 </td>
 </tr>
 <!-- ========== row 2 ========== -->
@@ -45,13 +47,14 @@ EDITING NOTES
 </td>
 <!-- column 2 - row 2 -->
 <td valign="middle">
-  <a href="https://openmodels.info">openmodels.info</a> is a collection of databases for searching basic, open engineering models and documents across a variety of engineering software and platforms.
+  <a href="https://openmodels.info">openmodels.info</a> is a collection of databases for searching basic and open engineering models and documents, across a variety of engineering software and platforms.
 </td>
 </tr>
 <!-- ========== row 3 ========== -->
 <tr>
 <!-- column 1 - row 3 -->
 <td valign="middle">
+ 
 <https://rivt.info> - rivt user manual
 
 <https://rivt.download> - rivt download repos
@@ -60,6 +63,7 @@ EDITING NOTES
 </td>
 <!-- column 2 - row 3 -->
 <td valign="middle">
+ 
 <https://openmodels.info> - model and document database
 </td>
 </tr>
@@ -79,12 +83,14 @@ Links to page from rivt.info that provides full text search of rivt reports on G
 <tr>
 <!-- column 1 - row 5 -->
 <td valign="middle">
+ 
 <https://pypi.org/project/rivtlib> - rivtlib on PyPI
 
 <https://rivtlib.dev> - rivtlib source code on GitHub
 </td>
 <!-- column 2 - row 5 -->
 <td valign="middle">
+ 
 <https://rivt.info/> - rivt full text search on GitHub
 </td>
 </tr>
@@ -103,10 +109,12 @@ Inspired by the Library of Alexandria, it indexes half a billion scholarly works
 <tr>
 <!-- column 1 - row 7 -->
 <td valign="middle">
+ 
 <https://rivt.tools> - rivt-tool repos
 </td>
 <!-- column 2 - row 7 -->
 <td valign="middle">
+ 
 <https://openalex.org> - full text search of rivt reports on GitHub
 </td>
 </tr>
