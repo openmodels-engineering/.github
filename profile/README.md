@@ -77,7 +77,7 @@ rivtlib is the runtime Python package for rivt.
 </td>  
 <!-- column 2 - row 4 -->
 <td valign="middle">
-Links to page from rivt.info that provides full text search of rivt reports on GitHub.
+rivt generates a markdown README version of a rivt report that is available through full text search on GitHub.
 </td>
 </tr>
 
