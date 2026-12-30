@@ -31,12 +31,14 @@ EDITING NOTES
 <a href="https://rivt.info"><img src="./rivt-final.png" width="140" alt="rivt logo"></a>
  
 **rivt Documents** <br><br>
+
 </td>
 <!-- column 2 - row 1 -->
 <td width="50%" align="center" valign="middle">
 <a href="https://openmodels.info"><img src="./opendb3.png" width="145" alt="rivt database logo"></a>
 
  **Searchable Databases**<br><br>
+
 </td>
 </tr>
 <!-- ========== row 2 ========== -->
