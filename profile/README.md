@@ -88,7 +88,7 @@ Links to page from rivt.info that provides full text search of rivt reports on G
  
 <https://pypi.org/project/rivtlib> - rivtlib on PyPI
 
-<https://rivtlib.dev> - source code for rivtlib on GitHub
+<https://rivtlib.dev> - source code for rivtlib
 </td>
 <!-- column 2 - row 5 -->
 <td valign="middle">
