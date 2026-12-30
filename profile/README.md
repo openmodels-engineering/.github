@@ -39,7 +39,7 @@ An open source project for writing and sharing basic engineering models and docu
 <td width="50%" align="center" valign="middle">
 <a href="https://openmodels.info"><img src="./opendb3.png" width="145" alt="rivt database logo"></a>
 
- **Searchable Databases**<br><br>
+ **Model and Document Databases**<br><br>
 
 </td>
 </tr>
