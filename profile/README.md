@@ -68,7 +68,7 @@ An open source project for writing and sharing basic engineering models and docu
 <!-- column 2 - row 3 -->
 <td valign="middle">
  
-<https://openmodels.info> - model and document database
+[https://openmodels.info](https://openmodels.info) - model and document database
 </td>
 </tr>
 <!-- ========== row 4 ========== -->
